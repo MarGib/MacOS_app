@@ -12,13 +12,13 @@ Małe, darmowe, natywne aplikacje na macOS: bez instalatora, bez reklam, bez do�
 
 | Aplikacja | Do czego służy | Rozmiar | Poradnik | Pobierz |
 |---|---|---|---|---|
-| **[MarGibFiles](https://github.com/MarGib/MarGibFiles/blob/main/README.pl.md)** ⭐ | Dwupanelowy menedżer plików: karty, kolejka transferów w tle, Quick Look, edytor tekstu, szukanie, porównywanie i synchronizacja folderów, zmiana wielu nazw, sumy kontrolne, ZIP, szyfrowanie AES-256, FTP/FTPS. Dostępny także na Windows. | ~455 KB (ZIP ~205 KB) | [README](https://github.com/MarGib/MarGibFiles/blob/main/macos/README.pl.md) | [⬇ Apple Silicon](https://github.com/MarGib/MarGibFiles/raw/main/releases/MarGibFiles-macOS-AppleSilicon.zip)<br>[⬇ Intel](https://github.com/MarGib/MarGibFiles/raw/main/releases/MarGibFiles-macOS-Intel.zip) |
+| **[MarGib Files](https://github.com/MarGib/MarGib-Files/blob/main/README.pl.md)** ⭐ | Dwupanelowy menedżer plików: karty, kolejka transferów w tle, Quick Look, edytor tekstu, szukanie, porównywanie i synchronizacja folderów, zmiana wielu nazw, sumy kontrolne, ZIP, szyfrowanie AES-256, FTP/FTPS. Dostępny także na Windows. | ~836 KB (ZIP ~394 KB) | [README](https://github.com/MarGib/MarGib-Files/blob/main/macos/README.pl.md) | [⬇ Apple Silicon](https://github.com/MarGib/MarGib-Files/raw/main/releases/MarGibFiles-macOS-AppleSilicon.zip)<br>[⬇ Intel](https://github.com/MarGib/MarGib-Files/raw/main/releases/MarGibFiles-macOS-Intel.zip) |
 
 Kod każdej aplikacji jest w jej własnym repozytorium, do którego prowadzi link w tabeli.
 
-### Podgląd: MarGibFiles
+### Podgląd: MarGib Files
 
-![MarGibFiles na macOS](https://github.com/MarGib/MarGibFiles/raw/main/macos/screenshots/01-dual-pane.png)
+![MarGib Files na macOS](https://github.com/MarGib/MarGib-Files/raw/main/macos/screenshots/01-dual-pane.png)
 
 ## Pierwsze uruchomienie
 
