@@ -12,7 +12,7 @@ Small, free, native apps for macOS: no installer, no ads, no bundled libraries. 
 
 | App | What It Does | Size | Guide | Download |
 |---|---|---|---|---|
-| **[MarGib Files](https://github.com/MarGib/MarGib-Files)** ⭐ | Dual-pane file manager: tabs, background transfer queue, Quick Look, text editor, search, folder comparison and synchronization, multi-rename, checksums, ZIP, AES-256 encryption, FTP/FTPS. Also available for Windows. | ~826 KB (ZIP ~383 KB) | [README](https://github.com/MarGib/MarGib-Files/blob/main/macos/README.md) | [⬇ Apple Silicon](https://github.com/MarGib/MarGib-Files/raw/main/releases/MarGibFiles-macOS-AppleSilicon.zip)<br>[⬇ Intel](https://github.com/MarGib/MarGib-Files/raw/main/releases/MarGibFiles-macOS-Intel.zip) |
+| **[MarGib Files](https://github.com/MarGib/MarGib-Files)** ⭐ | Dual-pane file manager: tabs, background transfer queue, Quick Look, text editor, search, folder comparison and synchronization, multi-rename, checksums, ZIP, AES-256 encryption, FTP/FTPS. Also available for Windows. | ~836 KB (ZIP ~394 KB) | [README](https://github.com/MarGib/MarGib-Files/blob/main/macos/README.md) | [⬇ Apple Silicon](https://github.com/MarGib/MarGib-Files/raw/main/releases/MarGibFiles-macOS-AppleSilicon.zip)<br>[⬇ Intel](https://github.com/MarGib/MarGib-Files/raw/main/releases/MarGibFiles-macOS-Intel.zip) |
 
 The code of each app is in its own repository, linked in the table.
 
