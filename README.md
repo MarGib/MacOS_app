@@ -12,7 +12,7 @@ Small, free, native apps for macOS: no installer, no ads, no bundled libraries. 
 
 | App | What It Does | Size | Guide | Download |
 |---|---|---|---|---|
-| **[MarGib Files](https://github.com/MarGib/MarGib-Files)** ⭐ | Dual-pane file manager: tabs, background transfer queue, Quick Look, text editor, search, folder comparison and synchronization, multi-rename, checksums, ZIP, AES-256 encryption, FTP/FTPS. Also available for Windows. | ~0.8 MB (DMG) | [User guide](https://github.com/MarGib/MarGib-Files/blob/main/docs/guide.md) | [⬇ .dmg](https://github.com/MarGib/MarGib-Files/raw/main/releases/MarGibFiles-macOS.dmg)<br>Apple Silicon + Intel |
+| **[MarGib Files](https://github.com/MarGib/MarGib-Files)** ⭐ | Dual-pane file manager: tabs, background transfer queue, Quick Look, a reader for EPUB, MOBI and AZW3 books, text editor, search, folder comparison and synchronization, multi-rename, checksums, ZIP, AES-256 encryption, FTP/FTPS/SFTP. 13 languages. Also available for Windows and Ubuntu. | ~6.1 MB (DMG) | [User guide](https://github.com/MarGib/MarGib-Files/blob/main/docs/guide.md) | [⬇ .dmg](https://github.com/MarGib/MarGib-Files/raw/main/releases/MarGibFiles-macOS.dmg)<br>Apple Silicon + Intel |
 
 The code of each app is in its own repository, linked in the table.
 
